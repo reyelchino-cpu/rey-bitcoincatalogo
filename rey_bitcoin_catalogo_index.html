@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Catálogo de herramientas y recursos Bitcoin de Rey Bitcoin.">
+<title>Rey Bitcoin | Recursos</title>
+<style>
+:root{--bg:#f5f7fa;--ink:#182230;--muted:#657386;--card:#fff;--line:#e4e9f0;--accent:#f3a712;--accent2:#fff4d8}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+header{background:#111c2b;color:#fff;padding:26px 18px 30px;text-align:center}
+.brand{display:inline-flex;align-items:center;gap:10px;font-size:clamp(25px,4vw,36px);font-weight:800;letter-spacing:.2px}
+.coin{display:grid;place-items:center;width:42px;height:42px;border-radius:50%;background:var(--accent);color:#17202b;font-weight:900;font-size:25px}
+header p{margin:8px 0 0;color:#d2d9e2;font-size:14px}
+main{max-width:980px;margin:25px auto;padding:0 16px 42px}
+section{margin:0 0 25px}
+h2{font-size:19px;margin:0 0 12px}
+.sub{color:var(--muted);font-size:13px;margin:-7px 0 13px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:11px}
+a.tile{min-height:116px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 10px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;text-align:center;text-decoration:none;color:var(--ink);transition:.15s}
+a.tile:hover{border-color:var(--accent);transform:translateY(-2px);box-shadow:0 5px 18px #18223012}
+.logo{width:43px;height:43px;border-radius:12px;background:#edf1f6;display:grid;place-items:center;overflow:hidden}
+.logo img{width:29px;height:29px;object-fit:contain}
+.logo .letter{font-weight:800;font-size:18px;color:#26364a}
+.product-photo{width:100%;height:92px;display:flex;align-items:center;justify-content:center;background:#fff;border-radius:10px;overflow:hidden}.product-photo img{max-width:100%;max-height:88px;width:auto;height:auto;object-fit:contain}.logo img{width:43px;height:43px;object-fit:contain}.logo:has(img){background:#fff}
+.name{font-size:13px;font-weight:700}
+.note{font-size:11px;color:var(--muted)}
+.placeholder{border-style:dashed!important;background:#fbfcfe!important;color:var(--muted)!important}
+.live{display:flex;align-items:center;gap:15px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px;text-decoration:none;color:var(--ink)}
+.live .logo{width:55px;height:55px;flex:0 0 55px}
+.live strong{display:block}.live small{display:block;color:var(--muted);margin-top:3px}
+footer{text-align:center;color:var(--muted);font-size:12px;padding:8px 16px 26px}
+@media(max-width:430px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}a.tile{min-height:105px;padding:10px 5px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand"><span class="coin">₿</span><span>REY BITCOIN</span></div>
+  <p>Herramientas y recursos para aprender y usar Bitcoin</p>
+</header>
+<main>
+  <section>
+    <h2>1. Billeteras frías · Cold Wallets</h2>
+    <p class="sub">Dispositivos para guardar y firmar transacciones de Bitcoin.</p>
+    <div class="grid">
+      <a class="tile" href="https://coldcard.com/" target="_blank" rel="noopener"><span class="product-photo"><img src="https://thebitcoinhole.com/img/item-types/hardware-wallets/coldcard-q.webp" alt="Dispositivo Coldcard Q"></span><span class="name">Coldcard Q</span><span class="note">Coinkite · Sitio oficial</span></a>
+      <a class="tile" href="https://blockstream.com/jade/" target="_blank" rel="noopener"><span class="product-photo"><img src="https://blockstream.com/img/jade/jade-plus-comparison.png" alt="Dispositivo Jade Plus"></span><span class="name">Jade Plus</span><span class="note">Blockstream · Sitio oficial</span></a>
+      <a class="tile" href="https://foundation.xyz/" target="_blank" rel="noopener"><span class="product-photo"><img src="https://images-na.ssl-images-amazon.com/images/I/71sJKljWjCL._UL500_.jpg" alt="Dispositivo Passport Prime"></span><span class="name">Passport</span><span class="note">Foundation · Sitio oficial</span></a>
+      <a class="tile" href="https://bitbox.swiss/" target="_blank" rel="noopener"><span class="product-photo"><img src="https://cdn.shopify.com/s/files/1/2305/4805/products/luchshie-apparatnie-koshelki-16_new.png" alt="Dispositivo BitBox02"></span><span class="name">BitBox02</span><span class="note">BitBox · Sitio oficial</span></a>
+      <a class="tile" href="https://selfcustody.github.io/krux/" target="_blank" rel="noopener"><span class="logo"><span class="letter">K</span></span><span class="name">Krux</span><span class="note">Firmware para varios dispositivos</span></a>
+      <a class="tile" href="https://seedsigner.com/" target="_blank" rel="noopener"><span class="logo"><span class="letter">S</span></span><span class="name">SeedSigner</span><span class="note">Dispositivo DIY para armar</span></a>
+    </div>
+  </section>
+  <section>
+    <h2>2. Swaps · USDT a Bitcoin</h2>
+    <p class="sub">Servicios para intercambiar USDT por BTC. Podemos agregar los proveedores que elijas.</p>
+    <div class="grid">
+      <div class="tile placeholder"><span class="logo"><span class="letter">↔</span></span><span class="name">Proveedor por agregar</span><span class="note">Enlace oficial pendiente</span></div>
+      <div class="tile placeholder"><span class="logo"><span class="letter">↔</span></span><span class="name">Proveedor por agregar</span><span class="note">Enlace oficial pendiente</span></div>
+      <div class="tile placeholder"><span class="logo"><span class="letter">↔</span></span><span class="name">Proveedor por agregar</span><span class="note">Enlace oficial pendiente</span></div>
+    </div>
+  </section>
+  <section>
+    <h2>3. Billeteras calientes · Hot Wallets</h2>
+    <p class="sub">Aplicaciones para usar Bitcoin desde el celular.</p>
+    <div class="grid">
+      <a class="tile" href="https://blockstream.com/green/" target="_blank" rel="noopener"><span class="logo"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/dc/e3/2e/dce32e7c-ad65-8a53-b4d6-3c5df017d092/AppIcon-1x_U007emarketing-0-7-0-sRGB-85-220-0.png/1200x630wa.png" alt="Logo de Blockstream Green"></span><span class="name">Blockstream Green</span><span class="note">Sitio oficial</span></a>
+      <a class="tile" href="https://aquawallet.com/" target="_blank" rel="noopener"><span class="logo"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/86/34/56/863456d7-3476-c344-996f-eeae3c2e07b6/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/1200x630wa.png" alt=""></span><span class="name">Aqua Wallet</span><span class="note">Sitio oficial</span></a>
+      <a class="tile" href="https://bullbitcoin.com/" target="_blank" rel="noopener"><span class="logo"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e2/00/4b/e2004bdf-f607-c7d6-8d3d-1bf4b101d7fc/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/1200x630wa.jpg" alt=""></span><span class="name">Bull Bitcoin</span><span class="note">Sitio oficial</span></a>
+      <a class="tile" href="https://phoenix.acinq.co/" target="_blank" rel="noopener"><span class="logo"><img src="https://storage.ghost.io/c/1a/be/1abe4e2e-00d1-468c-8ff7-edc20b535c8e/content/images/size/w1200/2024/04/Phoenix-large.jpg" alt=""></span><span class="name">Phoenix Wallet</span><span class="note">Sitio oficial</span></a>
+    </div>
+  </section>
+  <section>
+    <h2>4. Bitcoin en tiempo real</h2>
+    <a class="live" href="https://mempool.space/" target="_blank" rel="noopener">
+      <span class="logo"><img src="https://www.google.com/s2/favicons?domain=mempool.space&sz=64" alt=""></span>
+      <span><strong>Mempool.space</strong><small>Ver mempool, transacciones pendientes, comisiones y bloques en la red Bitcoin.</small></span>
+    </a>
+  </section>
+
+  <section>
+    <h2>5. Cómo funciona Bitcoin · Árbol de Merkle</h2>
+    <p class="sub">Las transacciones se resumen mediante hashes. Esos hashes se combinan por pares hasta obtener una raíz de Merkle que representa las transacciones del bloque.</p>
+    <div style="background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px;overflow:hidden">
+      <svg viewBox="0 0 640 250" role="img" aria-label="Diagrama de árbol de Merkle con cuatro transacciones, cuatro hashes intermedios y una raíz de Merkle" style="width:100%;height:auto;display:block">
+        <defs>
+          <style>
+            .ml{stroke:#9aa8b8;stroke-width:2;fill:none}
+            .mn{fill:#fff4d8;stroke:#e2a22a;stroke-width:1.5}
+            .mt{font: bold 12px system-ui,sans-serif;fill:#182230;text-anchor:middle}
+            .ms{font: 11px system-ui,sans-serif;fill:#657386;text-anchor:middle}
+          </style>
+        </defs>
+        <path class="ml" d="M320 48 L160 104 M320 48 L480 104 M160 148 L80 196 M160 148 L240 196 M480 148 L400 196 M480 148 L560 196"/>
+        <rect class="mn" x="250" y="12" width="140" height="38" rx="9"/><text class="mt" x="320" y="35">Raíz de Merkle</text>
+        <rect class="mn" x="95" y="104" width="130" height="42" rx="9"/><text class="mt" x="160" y="129">Hash A+B</text>
+        <rect class="mn" x="415" y="104" width="130" height="42" rx="9"/><text class="mt" x="480" y="129">Hash C+D</text>
+        <rect x="30" y="196" width="100" height="38" rx="8" fill="#eef3f8" stroke="#aab8c7"/><text class="mt" x="80" y="219">Hash A</text>
+        <rect x="190" y="196" width="100" height="38" rx="8" fill="#eef3f8" stroke="#aab8c7"/><text class="mt" x="240" y="219">Hash B</text>
+        <rect x="350" y="196" width="100" height="38" rx="8" fill="#eef3f8" stroke="#aab8c7"/><text class="mt" x="400" y="219">Hash C</text>
+        <rect x="510" y="196" width="100" height="38" rx="8" fill="#eef3f8" stroke="#aab8c7"/><text class="mt" x="560" y="219">Hash D</text>
+        <text class="ms" x="80" y="190">Transacción 1</text><text class="ms" x="240" y="190">Transacción 2</text><text class="ms" x="400" y="190">Transacción 3</text><text class="ms" x="560" y="190">Transacción 4</text>
+      </svg>
+      <p style="margin:8px 2px 0;color:var(--muted);font-size:12px">Esquema simplificado: cada hoja representa el hash de una transacción; los hashes se combinan por pares hasta llegar a la raíz.</p>
+    </div>
+  </section>
+
+</main>
+<footer>Rey Bitcoin · Recursos y enlaces oficiales · Verificá siempre la dirección antes de operar.</footer>
+</body>
+</html>
